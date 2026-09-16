@@ -49,7 +49,7 @@
 ![측정 이미지와 선택한 지점의 스펙트럼](docs/image-spectrum.png)
 
 <details>
-<summary>화면 더 보기</summary>
+<summary>워크플로우 보기</summary>
 
 ![분석 과정](docs/flowchart.jpg)
 
