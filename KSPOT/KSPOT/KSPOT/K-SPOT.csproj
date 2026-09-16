@@ -1,0 +1,957 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{15235AA8-F863-4082-84C1-F7B229AF00A0}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>KSPOT</RootNamespace>
+    <AssemblyName>K-SPOT 2025</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>logo_kspot_128.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.Charts.v21.2.Core, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.CodeParser.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Dashboard.v21.2.Core, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Dashboard.v21.2.Win, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.Desktop.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.DataAccess.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.DataAccess.v21.2.UI, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Diagram.v21.2.Core, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Images.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Map.v21.2.Core, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Office.v21.2.Core, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v21.2.Core, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v21.2.Drawing, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.PivotGrid.v21.2.Core, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v21.2.Core, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.RichEdit.v21.2.Core, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v21.2.Export, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Sparkline.v21.2.Core, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.TreeMap.v21.2.Core, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v21.2.UI, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpo.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraBars.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v21.2.Extensions, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraCharts.v21.2.UI, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v21.2.Wizard, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraDiagram.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraEditors.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGauges.v21.2.Core, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGauges.v21.2.Presets, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGauges.v21.2.Win, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGrid.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraMap.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraNavBar.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraPivotGrid.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraReports.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v21.2.CodeCompletion, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraReports.v21.2.Extensions, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraRichEdit.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraScheduler.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v21.2.Core, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraScheduler.v21.2.Core.Desktop, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraTreeList.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeMap.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraTreeMap.v21.2.UI, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraVerticalGrid.v21.2, Version=21.2.15.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelDataReader, Version=3.6.0.0, Culture=neutral, PublicKeyToken=93517dbe6a4012fa, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelDataReader.3.6.0\lib\net45\ExcelDataReader.dll</HintPath>
+    </Reference>
+    <Reference Include="ExcelDataReader.DataSet, Version=3.6.0.0, Culture=neutral, PublicKeyToken=93517dbe6a4012fa, processorArchitecture=MSIL">
+      <HintPath>..\packages\ExcelDataReader.DataSet.3.6.0\lib\net35\ExcelDataReader.DataSet.dll</HintPath>
+    </Reference>
+    <Reference Include="KSPOTHelper">
+      <HintPath>..\KSPOTHelper\KSPOTHelper.dll</HintPath>
+    </Reference>
+    <Reference Include="MathNet.Numerics, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\MathNet.Numerics.5.0.0\lib\net461\MathNet.Numerics.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.8.0.0\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Bcl.HashCode, Version=1.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Bcl.HashCode.1.1.1\lib\net461\Microsoft.Bcl.HashCode.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.DependencyInjection.Abstractions.8.0.0\lib\net462\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Extensions.Logging.Abstractions.8.0.0\lib\net462\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1001\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenCvSharp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=6adad1e807fea099, processorArchitecture=MSIL">
+      <HintPath>..\packages\OpenCvSharp4.4.9.0.20240103\lib\netstandard2.0\OpenCvSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenCvSharp.Extensions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=6adad1e807fea099, processorArchitecture=MSIL">
+      <HintPath>..\packages\OpenCvSharp4.Extensions.4.9.0.20240103\lib\netstandard2.0\OpenCvSharp.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="Python.Deployment, Version=1.5.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Python.Deployment.2.0.5\lib\netstandard2.0\Python.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="Python.Included, Version=3.10.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Python.Included.3.11.6\lib\netstandard2.0\Python.Included.dll</HintPath>
+    </Reference>
+    <Reference Include="Python.Runtime, Version=3.0.1.0, Culture=neutral, PublicKeyToken=5000fea6cba702dd, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\pythonnet.3.0.1\lib\netstandard2.0\Python.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Immutable, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Collections.Immutable.8.0.0\lib\net462\System.Collections.Immutable.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Data.SQLite, Version=1.0.103.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.Core.1.0.103\lib\net46\System.Data.SQLite.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.SQLite.EF6, Version=1.0.103.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.EF6.1.0.103\lib\net46\System.Data.SQLite.EF6.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.SQLite.Linq, Version=1.0.103.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.Linq.1.0.103\lib\net46\System.Data.SQLite.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Design" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.8.0.0\lib\net462\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing.Common, Version=7.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Drawing.Common.7.0.0\lib\net462\System.Drawing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Remoting" />
+    <Reference Include="System.Text.Encodings.Web, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Text.Encodings.Web.8.0.0\lib\net462\System.Text.Encodings.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Channels, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Channels.8.0.0\lib\net462\System.Threading.Channels.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net47\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationClient" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="WinFormHelper">
+      <HintPath>dll\WinFormHelper.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Configuration.cs" />
+    <Compile Include="Helpers\DialogManager.cs" />
+    <Compile Include="Helpers\DataFileManager.cs" />
+    <Compile Include="Helpers\ExtractMap\MapDataExtractor.cs" />
+    <Compile Include="Helpers\ExtractMap\MapExtractor.cs" />
+    <Compile Include="Helpers\ExtractMap\MapHeaderExtractor.cs" />
+    <Compile Include="Helpers\ExtractMap\MapImageExtractor.cs" />
+    <Compile Include="Helpers\ExtractMap\ThermoMapReader.cs" />
+    <Compile Include="Helpers\FontManager.cs" />
+    <Compile Include="Helpers\LibraryManager.cs" />
+    <Compile Include="Helpers\License\ExecutionTimeChecker.cs" />
+    <Compile Include="Helpers\License\LicenseAuthManager.cs" />
+    <Compile Include="Helpers\License\LicenseManager.cs" />
+    <Compile Include="Helpers\LineDrawer.cs" />
+    <Compile Include="Helpers\OpenCv\DrawHeatmap.cs" />
+    <Compile Include="Helpers\OpenCv\DrawParticle.cs" />
+    <Compile Include="Helpers\OpenCv\Zoom\ZoomAngleNavigate.cs" />
+    <Compile Include="Helpers\OpenCv\MatPanelParticleSelect.cs" />
+    <Compile Include="Helpers\OpenCv\MatPanelPoint.cs" />
+    <Compile Include="Helpers\OpenCv\MatPanelRuler.cs" />
+    <Compile Include="Helpers\OpenCv\MatPanelWrapper.cs" />
+    <Compile Include="Helpers\OpenCv\Zoom\MatPanelZoom.cs" />
+    <Compile Include="Helpers\OpenCv\Zoom\ZoomAngleCreate.cs" />
+    <Compile Include="Helpers\OpenCv\Zoom\ZoomAngleHelper.cs" />
+    <Compile Include="Helpers\OpenCv\Zoom\ZoomAngleMoving.cs" />
+    <Compile Include="Helpers\PythonDataFormat.cs" />
+    <Compile Include="Helpers\ChartHelper.cs" />
+    <Compile Include="Helpers\RegisterHelper.cs" />
+    <Compile Include="Helpers\RotateLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Helpers\SkinHelper.cs" />
+    <Compile Include="Helpers\TablePanelHelper.cs" />
+    <Compile Include="Helpers\ExecuteTimerHelper.cs" />
+    <Compile Include="Helpers\TokenManager.cs" />
+    <Compile Include="Helpers\UI\AlertHelper.cs" />
+    <Compile Include="Helpers\UI\DockPanelManager.cs" />
+    <Compile Include="Helpers\UI\SplashAnalysisView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Helpers\UI\SplashAnalysisView.Designer.cs">
+      <DependentUpon>SplashAnalysisView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\AddParticleModel.cs" />
+    <Compile Include="Models\AllSampleHitogramModel.cs" />
+    <Compile Include="Models\AnalysisResultDetectedModel.cs" />
+    <Compile Include="Models\MainPanelModel.cs" />
+    <Compile Include="Models\PreferenceModel.cs" />
+    <Compile Include="Models\ThemeInfoModel.cs" />
+    <Compile Include="Models\SpectrumFileEditModel.cs" />
+    <Compile Include="Models\ThemeListModel.cs" />
+    <Compile Include="Models\VisualHeatmapModel.cs" />
+    <Compile Include="Presenters\AddParticlePresenter.cs" />
+    <Compile Include="Presenters\AllSampleHistogramPresenter.cs" />
+    <Compile Include="Presenters\AnalysisDataPresenter.cs" />
+    <Compile Include="Presenters\AnalysisResultDetectedPresenter.cs" />
+    <Compile Include="Models\SampleInfoModel.cs" />
+    <Compile Include="Presenters\ResultReportSettingPresenter.cs" />
+    <Compile Include="Presenters\SampleInfoPresenter.cs" />
+    <Compile Include="Presenters\MaterialAddPresenter.cs" />
+    <Compile Include="Presenters\OpenCvHeatmapPresenter.cs" />
+    <Compile Include="Presenters\OpenCvPresenter.cs" />
+    <Compile Include="Presenters\ThemeInfoPresenter.cs" />
+    <Compile Include="Presenters\SpectrumFileEditPresenter.cs" />
+    <Compile Include="Presenters\ThemeListPresenter.cs" />
+    <Compile Include="Presenters\VisualOpenCvHeatmapPresenter.cs" />
+    <Compile Include="Properties\Assembly.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Assembly.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Test\DashBoardView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Test\DashBoardView.Designer.cs">
+      <DependentUpon>DashBoardView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Test\EnviChart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Test\EnviChart.Designer.cs">
+      <DependentUpon>EnviChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Test\EnviHeatmap.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Test\EnviHeatmap.Designer.cs">
+      <DependentUpon>EnviHeatmap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GlobalVariable.cs" />
+    <Compile Include="Helpers\LogSingleton.cs" />
+    <Compile Include="Helpers\PythonExecute.cs" />
+    <Compile Include="Helpers\ReportManager.cs" />
+    <Compile Include="Helpers\UI\BarManager.cs" />
+    <Compile Include="Helpers\FindFigure.cs" />
+    <Compile Include="Helpers\PythonDotNet.cs" />
+    <Compile Include="Helpers\Database\SQLiteCopyDB.cs" />
+    <Compile Include="Helpers\Database\SQLiteSingleton.cs" />
+    <Compile Include="Helpers\Database\SQLQueryExecute.cs" />
+    <Compile Include="Helpers\Database\SQLQueryOption.cs" />
+    <Compile Include="Helpers\UI\Form_Loading.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Helpers\UI\Form_Loading.Designer.cs">
+      <DependentUpon>Form_Loading.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helpers\UI\GridManager.cs" />
+    <Compile Include="Helpers\UI\Loading.cs" />
+    <Compile Include="Models\AnalysisDataModel.cs" />
+    <Compile Include="Models\LibraryManageModel.cs" />
+    <Compile Include="Models\SampleListModel.cs" />
+    <Compile Include="Models\ResultReportModel.cs" />
+    <Compile Include="Models\VisualPrintModel.cs" />
+    <Compile Include="Presenters\LibraryManagePresenter.cs" />
+    <Compile Include="Presenters\LibraryPresenter.cs" />
+    <Compile Include="Presenters\MainPanelPresenter.cs" />
+    <Compile Include="Presenters\MainPresenter.cs" />
+    <Compile Include="Presenters\SampleListPresenter.cs" />
+    <Compile Include="Presenters\VisualPrintPresenter.cs" />
+    <Compile Include="Test\OpenCvForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Test\OpenCvForm.Designer.cs">
+      <DependentUpon>OpenCvForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Abstract\IAddParticleView.cs" />
+    <Compile Include="Views\Abstract\IAllSampleHistogramView.cs" />
+    <Compile Include="Views\Abstract\IAnalysisResultDetectedView.cs" />
+    <Compile Include="Views\Abstract\IResultReportSettingView.cs" />
+    <Compile Include="Views\Abstract\ISampleInfoView.cs" />
+    <Compile Include="Views\Abstract\IMatPanel.cs" />
+    <Compile Include="Views\Abstract\IOpenCvMultiple.cs" />
+    <Compile Include="Views\Abstract\IOpenCvPanel.cs" />
+    <Compile Include="Views\Abstract\IThemeInfoView.cs" />
+    <Compile Include="Views\Abstract\IThemeListView.cs" />
+    <Compile Include="Views\Abstract\IVisualOpenCvHeatmapView.cs" />
+    <Compile Include="Views\Concrete\AddParticleView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\AddParticleView.Designer.cs">
+      <DependentUpon>AddParticleView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\AdminUtilitiesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\AdminUtilitiesForm.Designer.cs">
+      <DependentUpon>AdminUtilitiesForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\AllSampleHistogramView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\AllSampleHistogramView.Designer.cs">
+      <DependentUpon>AllSampleHistogramView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\AnalysisBatchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\AnalysisBatchForm.Designer.cs">
+      <DependentUpon>AnalysisBatchForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\AnalysisDataHistoryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\AnalysisDataHistoryForm.Designer.cs">
+      <DependentUpon>AnalysisDataHistoryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\AnalysisResultDetectedView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\AnalysisResultDetectedView.Designer.cs">
+      <DependentUpon>AnalysisResultDetectedView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\AnalysisSettingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\AnalysisSettingForm.Designer.cs">
+      <DependentUpon>AnalysisSettingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\CategoryEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\CategoryEditForm.Designer.cs">
+      <DependentUpon>CategoryEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\CategorySettingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\CategorySettingForm.Designer.cs">
+      <DependentUpon>CategorySettingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\QuickGuideForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\QuickGuideForm.Designer.cs">
+      <DependentUpon>QuickGuideForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\ReleaseNoteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\ReleaseNoteForm.Designer.cs">
+      <DependentUpon>ReleaseNoteForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\ResultReportPreview.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\ResultReportPreview.Designer.cs">
+      <DependentUpon>ResultReportPreview.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\SampleInfoView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\SampleInfoView.Designer.cs">
+      <DependentUpon>SampleInfoView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\NoDataView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\NoDataView.Designer.cs">
+      <DependentUpon>NoDataView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\SystemInfoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\SystemInfoForm.Designer.cs">
+      <DependentUpon>SystemInfoForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\ThemeListChart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\ThemeListChart.Designer.cs">
+      <DependentUpon>ThemeListChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\DiagramMenuBar.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\DiagramMenuBar.Designer.cs">
+      <DependentUpon>DiagramMenuBar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\AnalysisResultEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\AnalysisResultEditForm.Designer.cs">
+      <DependentUpon>AnalysisResultEditForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\AboutForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\AboutForm.Designer.cs">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\LicenseInputForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\LicenseInputForm.Designer.cs">
+      <DependentUpon>LicenseInputForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\OpenCvHeatmap.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\OpenCvHeatmap.Designer.cs">
+      <DependentUpon>OpenCvHeatmap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\PreferenceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\PreferenceForm.Designer.cs">
+      <DependentUpon>PreferenceForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\ThemeInfoView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\ThemeInfoView.Designer.cs">
+      <DependentUpon>ThemeInfoView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\ResultReportCover.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\ResultReportCover.Designer.cs">
+      <DependentUpon>ResultReportCover.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\SpectrumFileEditView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\SpectrumFileEditView.Designer.cs">
+      <DependentUpon>SpectrumFileEditView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\SpectrumView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\SpectrumView.Designer.cs">
+      <DependentUpon>SpectrumView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helpers\UI\SplashMainView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Helpers\UI\SplashMainView.Designer.cs">
+      <DependentUpon>SplashMainView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\ThemeListView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\ThemeListView.Designer.cs">
+      <DependentUpon>ThemeListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\VisualOpenCvHeatmapView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\OpenCvPanel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\OpenCvPanel.Designer.cs">
+      <DependentUpon>OpenCvPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Abstract\IAnalysisDataView.cs" />
+    <Compile Include="Views\Abstract\ILibraryManageView.cs" />
+    <Compile Include="Views\Abstract\ILibraryView.cs" />
+    <Compile Include="Views\Abstract\IMainImageView.cs" />
+    <Compile Include="Views\Abstract\IMainPanelView.cs" />
+    <Compile Include="Views\Abstract\IMainView.cs" />
+    <Compile Include="Views\Abstract\IMaterialAddView.cs" />
+    <Compile Include="Views\Abstract\ISampleListView.cs" />
+    <Compile Include="Views\Abstract\ISpectrumFileEditView.cs" />
+    <Compile Include="Views\Abstract\IVisualPrintView.cs" />
+    <Compile Include="Views\Concrete\AnalysisDataView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\AnalysisDataView.Designer.cs">
+      <DependentUpon>AnalysisDataView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\LibraryManageView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\LibraryManageView.Designer.cs">
+      <DependentUpon>LibraryManageView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\LibraryView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\LibraryView.Designer.cs">
+      <DependentUpon>LibraryView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\MainImageView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\MainImageView.Designer.cs">
+      <DependentUpon>MainImageView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\MainPanelView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\MainPanelView.Designer.cs">
+      <DependentUpon>MainPanelView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\MainView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\MainView.Designer.cs">
+      <DependentUpon>MainView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Views\Concrete\MaterialAddView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\MaterialAddView.Designer.cs">
+      <DependentUpon>MaterialAddView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\SampleListView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\SampleListView.Designer.cs">
+      <DependentUpon>SampleListView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\ResultReportSettingView.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\ResultReportSettingView.Designer.cs">
+      <DependentUpon>ResultReportSettingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\VisualOpenCvHeatmapView.Designer.cs">
+      <DependentUpon>VisualOpenCvHeatmapView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\VisualPrintView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\VisualPrintView.Designer.cs">
+      <DependentUpon>VisualPrintView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\ResultReportView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\ResultReportView.Designer.cs">
+      <DependentUpon>ResultReportView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Concrete\PreferenceView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Views\Concrete\PreferenceView.Designer.cs">
+      <DependentUpon>PreferenceView.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Helpers\UI\SplashAnalysisView.resx">
+      <DependentUpon>SplashAnalysisView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Test\DashBoardView.resx">
+      <DependentUpon>DashBoardView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Test\EnviChart.resx">
+      <DependentUpon>EnviChart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Test\EnviHeatmap.resx">
+      <DependentUpon>EnviHeatmap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Helpers\UI\Form_Loading.resx">
+      <DependentUpon>Form_Loading.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Test\OpenCvForm.resx">
+      <DependentUpon>OpenCvForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\AddParticleView.resx">
+      <DependentUpon>AddParticleView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\AdminUtilitiesForm.resx">
+      <DependentUpon>AdminUtilitiesForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\AllSampleHistogramView.resx">
+      <DependentUpon>AllSampleHistogramView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\AnalysisBatchForm.resx">
+      <DependentUpon>AnalysisBatchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\AnalysisDataHistoryForm.resx">
+      <DependentUpon>AnalysisDataHistoryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\AnalysisResultDetectedView.resx">
+      <DependentUpon>AnalysisResultDetectedView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\AnalysisSettingForm.resx">
+      <DependentUpon>AnalysisSettingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\CategoryEditForm.resx">
+      <DependentUpon>CategoryEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\CategorySettingForm.resx">
+      <DependentUpon>CategorySettingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\QuickGuideForm.resx">
+      <DependentUpon>QuickGuideForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\ReleaseNoteForm.resx">
+      <DependentUpon>ReleaseNoteForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\ResultReportPreview.resx">
+      <DependentUpon>ResultReportPreview.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\SampleInfoView.resx">
+      <DependentUpon>SampleInfoView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\NoDataView.resx">
+      <DependentUpon>NoDataView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\SystemInfoForm.resx">
+      <DependentUpon>SystemInfoForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\ThemeListChart.resx">
+      <DependentUpon>ThemeListChart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\DiagramMenuBar.resx">
+      <DependentUpon>DiagramMenuBar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\AnalysisResultEditForm.resx">
+      <DependentUpon>AnalysisResultEditForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\AboutForm.resx">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\LicenseInputForm.resx">
+      <DependentUpon>LicenseInputForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\OpenCvHeatmap.resx">
+      <DependentUpon>OpenCvHeatmap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\PreferenceForm.resx">
+      <DependentUpon>PreferenceForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\ThemeInfoView.resx">
+      <DependentUpon>ThemeInfoView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\ResultReportCover.resx">
+      <DependentUpon>ResultReportCover.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\SpectrumFileEditView.resx">
+      <DependentUpon>SpectrumFileEditView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\OpenCvPanel.resx">
+      <DependentUpon>OpenCvPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\AnalysisDataView.resx">
+      <DependentUpon>AnalysisDataView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\LibraryManageView.resx">
+      <DependentUpon>LibraryManageView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\LibraryView.resx">
+      <DependentUpon>LibraryView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\MainImageView.resx">
+      <DependentUpon>MainImageView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\MainPanelView.resx">
+      <DependentUpon>MainPanelView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\MainView.resx">
+      <DependentUpon>MainView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\MaterialAddView.resx">
+      <DependentUpon>MaterialAddView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\SampleListView.resx">
+      <DependentUpon>SampleListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\ResultReportSettingView.resx">
+      <DependentUpon>ResultReportSettingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\SpectrumView.resx">
+      <DependentUpon>SpectrumView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Helpers\UI\SplashMainView.resx">
+      <DependentUpon>SplashMainView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\ThemeListView.resx">
+      <DependentUpon>ThemeListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\VisualOpenCvHeatmapView.resx">
+      <DependentUpon>VisualOpenCvHeatmapView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\VisualPrintView.resx">
+      <DependentUpon>VisualPrintView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\ResultReportView.resx">
+      <DependentUpon>ResultReportView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\Concrete\PreferenceView.resx">
+      <DependentUpon>PreferenceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="font\PretendardVariable.ttf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tracking.svg" />
+    <None Include="Resources\FocuseEnable.svg" />
+    <None Include="Resources\FocuseDisable.svg" />
+    <None Include="Resources\ChangeBackground.svg" />
+    <None Include="Resources\RemoveParticles.svg" />
+    <None Include="Resources\OverlaidSpectra.svg" />
+    <None Include="Resources\Modify.svg" />
+    <None Include="Resources\MergeParticles.svg" />
+    <None Include="Resources\EditHistory.svg" />
+    <None Include="Resources\AssignShapes.svg" />
+    <None Include="img\Svg\General\Batch AI.svg" />
+    <None Include="img\Svg\General\home.svg" />
+    <None Include="img\Svg\General\Open File.svg" />
+    <None Include="img\Svg\General\Preferences.svg" />
+    <None Include="img\Svg\General\Print.svg" />
+    <None Include="img\Svg\General\Report.svg" />
+    <None Include="img\Svg\General\Run AI.svg" />
+    <None Include="img\Svg\General\Run AI-1.svg" />
+    <None Include="img\Svg\Original hyper\Back.svg" />
+    <None Include="img\Svg\Original hyper\Front.svg" />
+    <None Include="img\Svg\Original hyper\Move.svg" />
+    <None Include="img\Svg\Original hyper\Point.svg" />
+    <None Include="img\Svg\Original hyper\Reset.svg" />
+    <None Include="img\Svg\Original hyper\ruler.svg" />
+    <None Include="img\Svg\Original hyper\Save Img.svg" />
+    <None Include="img\Svg\Original hyper\Save.svg" />
+    <None Include="img\Svg\Original hyper\Upload Img.svg" />
+    <None Include="img\Svg\Original hyper\Upload Img-1.svg" />
+    <None Include="img\Svg\Original hyper\Zoom In\Out.svg" />
+    <None Include="img\Svg\Project List\Add Project.svg" />
+    <None Include="img\Svg\Project List\Delete Project.svg" />
+    <None Include="img\Svg\Project List\Update Project.svg" />
+    <None Include="img\Svg\Sample list of project\All of sample histogram.svg" />
+    <None Include="img\Svg\Spectrum - select spot\Dl data.svg" />
+    <None Include="img\Svg\Spectrum - select spot\Export.svg" />
+    <None Include="img\Svg\Sample list of project\histogram.svg" />
+    <None Include="img\Svg\Analyzed hyperspectral image\DisableFocusMove.svg" />
+    <None Include="img\Svg\Analyzed hyperspectral image\EnableFocusMove.svg" />
+    <None Include="img\Svg\TopMenu\report.svg" />
+    <None Include="img\Svg\TopMenu\runAI.svg" />
+    <None Include="img\Svg\TopMenu\setting.svg" />
+    <None Include="img\Svg\TopMenu\about.svg" />
+    <None Include="img\Svg\TopMenu\Exit.svg" />
+    <None Include="img\Svg\TopMenu\help.svg" />
+    <None Include="img\Svg\TopMenu\openfile.svg" />
+    <None Include="img\Svg\TopMenu\print.svg" />
+    <None Include="img\Hotkey.png" />
+    <None Include="img\Guide.png" />
+    <None Include="img\relasenote.svg" />
+    <None Include="img\Svg\Security_WarningCircled2.svg" />
+    <None Include="img\Svg\Security_Warning.svg" />
+    <None Include="img\Svg\Security_WarningCircled1.svg" />
+    <None Include="img\Security_WarningCircled2.png" />
+    <None Include="img\Security_Warning.png" />
+    <None Include="img\Security_WarningCircled1.png" />
+    <None Include="img\BO_Validation.png" />
+    <None Include="img\logo_kspot.png" />
+    <None Include="img\Comment_16x16.png" />
+    <None Include="img\Example_16x16.png" />
+    <None Include="img\Article_16x16.png" />
+    <None Include="img\Notes_16x16.png" />
+    <None Include="img\TextBox_16x16.png" />
+    <None Include="img\AttachmentObject_16x16.png" />
+    <None Include="img\Paste_16x16.png" />
+    <None Include="img\Info_16x16.png" />
+    <None Include="img\ExportFile_16x16.png" />
+    <None Include="img\Up_16x16.png" />
+    <None Include="img\Svg\Original hyper\highlight_region_icon.svg" />
+    <Content Include="logo_kspot_128.ico" />
+    <Content Include="Properties\Assembly.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>Assembly.cs</LastGenOutput>
+    </Content>
+    <None Include="Resources\hand_up.png" />
+    <None Include="Resources\hand_down.png" />
+    <None Include="Resources\PinButton.svg" />
+    <None Include="Resources\security_visibility1.svg" />
+    <None Include="Resources\security_visibilityoff.svg" />
+    <None Include="Resources\security_visibility.svg" />
+    <None Include="Resources\Apply_16x16.png" />
+    <None Include="Resources\Cancel_16x16.png" />
+    <None Include="Resources\select_16x16.png" />
+    <None Include="Resources\zoom2_16x16.png" />
+    <None Include="Resources\forward_16x161.png" />
+    <None Include="Resources\backward_16x162.png" />
+    <None Include="Resources\add_16x163.png" />
+    <None Include="Resources\add_16x162.png" />
+    <None Include="Resources\save_16x16.png" />
+    <None Include="Resources\backward_16x161.png" />
+    <None Include="Resources\forward_16x16.png" />
+    <None Include="Resources\backward_16x16.png" />
+    <None Include="Resources\home_16x16.png" />
+    <None Include="img\demo_img%40x2.png" />
+    <None Include="img\demo_img.png" />
+    <None Include="img\demo_img%4070%25.png" />
+    <None Include="img\Palette_16x16.png" />
+    <None Include="img\HighlightActiveElements_16x16.png" />
+    <None Include="img\Windows_16x16.png" />
+    <None Include="img\logo-thermo-fisher.png" />
+    <None Include="img\logo-cheminet.png" />
+    <None Include="img\Cancel_16x16.png" />
+    <None Include="img\Apply_16x16.png" />
+    <None Include="img\Open_16x16.png" />
+    <None Include="img\Image_16x16.png" />
+    <None Include="img\PinButton.svg" />
+    <None Include="img\UnpinButton.svg" />
+    <None Include="img\PictureShapeOutlineColor_16x16.png" />
+    <None Include="img\no_data.png" />
+    <None Include="img\bg_analysis.jpg" />
+    <None Include="img\Sparkline.svg" />
+    <None Include="img\ChartType_SwiftPlot.svg" />
+    <None Include="img\Question_16x16.png" />
+    <None Include="img\Index_16x16.png" />
+    <None Include="img\circle_gray_fill.png" />
+    <None Include="img\circle_red.png" />
+    <None Include="img\circle_yellow_fill.png" />
+    <None Include="img\circle_green_fill.png" />
+    <None Include="img\circle_blue_fill.png" />
+    <None Include="img\copyright.png" />
+    <None Include="img\Security_Security.svg" />
+    <None Include="img\Security_Security.png" />
+    <None Include="img\Properties_16x16.png" />
+    <None Include="img\Show_16x16.png" />
+    <None Include="img\Hide_16x16.png" />
+    <None Include="img\Refresh_16x16.png" />
+    <None Include="img\Refresh2_16x16.png" />
+    <None Include="img\Reset_16x16.png" />
+    <None Include="img\Cancel_16x162.png" />
+    <None Include="img\Actions_DeleteCircled.png" />
+    <None Include="img\Actions_AddCircled.png" />
+    <Content Include="OpenCvSharpExtern.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\zoomin_16x16.png" />
+    <None Include="Resources\add_16x161.png" />
+    <None Include="Resources\selecttool_16x16.png" />
+    <None Include="Resources\pointer_16x16.png" />
+    <None Include="Resources\refresh_16x16.png" />
+    <None Include="Resources\rulervertical_16x16.png" />
+    <None Include="Resources\zoom_16x16.png" />
+    <None Include="Resources\add_16x16.png" />
+    <None Include="img\DropLines_16x16.png" />
+    <None Include="img\ErrorBarsNone_16x16.png" />
+    <None Include="img\Delete_16x16.png" />
+    <None Include="img\Merge_16x16.png" />
+    <Content Include="logo_kspot.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Python\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\System.Data.SQLite.Core.1.0.103\build\net46\System.Data.SQLite.Core.targets" Condition="Exists('..\packages\System.Data.SQLite.Core.1.0.103\build\net46\System.Data.SQLite.Core.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>이 프로젝트는 이 컴퓨터에 없는 NuGet 패키지를 참조합니다. 해당 패키지를 다운로드하려면 NuGet 패키지 복원을 사용하십시오. 자세한 내용은 http://go.microsoft.com/fwlink/?LinkID=322105를 참조하십시오. 누락된 파일은 {0}입니다.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\System.Data.SQLite.Core.1.0.103\build\net46\System.Data.SQLite.Core.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\System.Data.SQLite.Core.1.0.103\build\net46\System.Data.SQLite.Core.targets'))" />
+  </Target>
+  <PropertyGroup>
+    <PreBuildEvent>if $(ConfigurationName) == Debug goto :debug
+:release
+"$(DevEnvDir)TextTransform.exe" -out "$(ProjectDir)Properties\Assembly.cs" "$(ProjectDir)Properties\Assembly.tt"
+goto :exit
+
+:debug
+
+:exit</PreBuildEvent>
+  </PropertyGroup>
+</Project>

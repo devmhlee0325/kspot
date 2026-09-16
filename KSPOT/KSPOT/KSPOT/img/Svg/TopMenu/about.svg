@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_레이어_1" data-name="레이어_1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #45479b;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M12,0C5.37,0,0,5.37,0,12s5.37,12,12,12,12-5.37,12-12S18.63,0,12,0ZM13.45,19.1h-2.92V7.88h2.92v11.21ZM13.45,6.55h-2.92v-2.8h2.92v2.8Z"/>
+</svg>

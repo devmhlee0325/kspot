@@ -1,0 +1,11 @@
+﻿<#@ template language="C#" hostspecific="true" #>
+
+using System.Reflection;
+
+[assembly: AssemblyTitle("K-SPOT License Manager")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("")]
+[assembly: AssemblyProduct("K-SPOT (Korean Spectrum Profiler of Things) License Manager")]
+[assembly: AssemblyCopyright("Copyright © <#=DateTime.Now.Year#> CHEM.I.NET, LTD. ALL RIGHTS RESERVED.")]
+[assembly: AssemblyVersion("<#=DateTime.Now.Year#>.<#=DateTime.Now.ToString("MM")#>.<#=DateTime.Now.ToString("dd")#>.<#=DateTime.Now.ToString("HHmm")#>")]

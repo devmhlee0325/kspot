@@ -1,0 +1,644 @@
+﻿<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>WinFormHelper</name>
+    </assembly>
+    <members>
+        <member name="T:WinFormHelper.Control.ComboBoxHelper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.String)">
+            <summary>
+            ComboBox 초기화
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="name_init">초기문자열</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.Text.StringBuilder)">
+            <summary>
+            ComboBox StringBuilder 적용
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="rs">StringBuilder 문자열</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.String,System.Char)">
+            <summary>
+            ComboBox String 적용(문자열 구분자)
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="str">데이터 문자열</param>
+            <param name="separator">구분자</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.String,System.Char,System.String)">
+            <summary>
+            ComboBox String 적용(문자열 구분자)
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="str">데이터 문자열</param>
+            <param name="separator">구분자</param>
+            <param name="name_init">초기문자열</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.String,System.String,System.Char)">
+            <summary>
+            ComboBox String 적용(문자열 구분자)
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="str_code">데이터(코드) 문자열</param>
+            <param name="str_name">데이터(명칭) 문자열</param>
+            <param name="separator">구분자</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.String,System.String,System.Char,System.String)">
+            <summary>
+            ComboBox String 적용(문자열 구분자)
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="str_code">데이터(코드) 문자열</param>
+            <param name="str_name">데이터(명칭) 문자열</param>
+            <param name="separator">구분자</param>
+            <param name="name_init">초기문자열</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.Data.DataSet,System.String,System.String)">
+            <summary>
+            ComboBox DataSet 적용
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="ds">DataSet</param>
+            <param name="code">DataSet 코드컬럼</param>
+            <param name="name">DataSet 이름컬럼</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.Data.DataSet,System.String,System.String,System.String)">
+            <summary>
+            ComboBox DataSet 적용
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="ds">DataSet</param>
+            <param name="code">DataSet 코드컬럼</param>
+            <param name="name">DataSet 이름컬럼</param>
+            <param name="name_init">초기문자열</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.Data.DataSet,System.String,System.String,System.Int32,System.Char)">
+            <summary>
+            ComboBox DataSet 적용
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="ds">DataSet</param>
+            <param name="code">DataSet 코드컬럼</param>
+            <param name="name">DataSet 이름컬럼</param>
+            <param name="row">DataSet 행 위치</param>
+            <param name="sp">구분자</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.Data.DataSet,System.String,System.String,System.String,System.Int32,System.Char)">
+            <summary>
+            ComboBox DataSet 적용
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="ds">DataSet</param>
+            <param name="code">DataSet 코드컬럼</param>
+            <param name="name">DataSet 이름컬럼</param>
+            <param name="name_init">초기문자열</param>
+            <param name="row">DataSet 행 위치</param>
+            <param name="sp">구분자</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.Data.DataTable,System.String,System.String)">
+            <summary>
+            ComboBox DataTable 적용
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="dt">DataTable</param>
+            <param name="code">DataTable 코드컬럼</param>
+            <param name="name">DataTable 이름컬럼</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.Data.DataTable,System.String,System.String,System.String)">
+            <summary>
+            ComboBox DataTable 적용
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="ds">DataTable</param>
+            <param name="code">DataTable 코드컬럼</param>
+            <param name="name">DataTable 이름컬럼</param>
+            <param name="name_init">초기문자열</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.Data.DataTable,System.String,System.String,System.Int32,System.Char)">
+            <summary>
+            ComboBox DataTable 적용
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="ds">DataTable</param>
+            <param name="code">DaDataTabletaSet 코드컬럼</param>
+            <param name="name">DataTable 이름컬럼</param>
+            <param name="row">DataTable 행 위치</param>
+            <param name="sp">구분자</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.Data.DataTable,System.String,System.String,System.String,System.Int32,System.Char)">
+            <summary>
+            ComboBox DataTable 적용
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="ds">DataTable</param>
+            <param name="code">DataTable 코드컬럼</param>
+            <param name="name">DataTable 이름컬럼</param>
+            <param name="name_init">초기문자열</param>
+            <param name="row">DataTable 행 위치</param>
+            <param name="sp">구분자</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.Data.DataRow[],System.String,System.String)">
+            <summary>
+            ComboBox DataSet 적용
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="dr">DataRow[]</param>
+            <param name="code">DataSet 코드컬럼</param>
+            <param name="name">DataSet 이름컬럼</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.#ctor(System.Windows.Forms.ComboBox,System.Data.DataRow[],System.String,System.String,System.String)">
+            <summary>
+            ComboBox DataSet 적용
+            </summary>
+            <param name="box">ComboBox Name</param>
+            <param name="dr">DataRow[]</param>
+            <param name="code">DataSet 코드컬럼</param>
+            <param name="name">DataSet 이름컬럼</param>
+            <param name="name_init">초기문자열</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.InputDataSet(System.Windows.Forms.ComboBox,System.Collections.ArrayList)">
+            <summary>
+            ComboBox 데이터 입력
+            </summary>
+            <param name="box"></param>
+            <param name="member"></param>
+        </member>
+        <member name="M:WinFormHelper.Control.ComboBoxHelper.ComboBoxWidth(System.Object,System.EventArgs)">
+            <summary>
+            ComboBox 너비 자동조절
+            </summary>
+            <param name="sender"></param>
+            <param name="e"></param>
+        </member>
+        <member name="T:WinFormHelper.Control.ContextMenuHelper">
+            <summary>
+            CONTEXT 메뉴 관련 함수
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.ContextMenuHelper.AddMenu(System.String[],System.EventHandler[])">
+            <summary>
+            CONTEXT 메뉴(TEXT와 EVENT 수가 동일해야 함)
+            </summary>
+            <param name="menu_text">메뉴TEXT</param>
+            <param name="menu_event">메뉴EVENT</param>
+            <returns></returns>
+        </member>
+        <member name="T:WinFormHelper.Control.MutexManager">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.MutexManager.DuplicateExecution">
+            <summary>
+            중복된 프로그램이 실행중인지 확인
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WinFormHelper.Control.MutexManager.DuplicateExecution(System.String)">
+            <summary>
+            중복된 프로그램이 실행중인지 확인(Mutex)
+            함수로 사용시 오류, Main에서만 사용가능으로 인한 Private화(삭제)
+            LittmannClient 프로젝트에 직접적용됨
+            </summary>
+            <param name="process_name"></param>
+            <returns></returns>
+        </member>
+        <member name="T:WinFormHelper.Control.ImageButtonHelper">
+            <summary>
+            PictureBox를 버튼처럼 설정
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.ImageButtonHelper.#ctor(System.Windows.Forms.PictureBox,System.Drawing.Image,System.Drawing.Image,System.Drawing.Image)">
+            <summary>
+            PictureBox를 버튼처럼 설정
+            </summary>
+            <param name="box">PictureBox Control</param>
+            <param name="img_basic">PictureBox Image 기본</param>
+            <param name="img_mouse">PictureBox Image 마우스오버</param>
+            <param name="img_press">PictureBox Image 클릭</param>
+        </member>
+        <member name="T:WinFormHelper.Control.LabelHelper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.LabelHelper.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.LabelHelper.Point(System.Windows.Forms.Label,System.String,System.String,System.String)">
+            <summary>
+            Label 강조
+            </summary>
+            <param name="label">Label Control</param>
+            <param name="str_normal1">일반문구1</param>
+            <param name="str_point">강조문구(Red)</param>
+            <param name="str_normal2">일반문구2</param>
+        </member>
+        <member name="T:WinFormHelper.Control.PanelHelper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.PanelHelper.#ctor">
+            <summary>
+            PANEL HELPER 초기화(AutoScroll/NonScroll)
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.PanelHelper.#ctor(System.Windows.Forms.Form,System.Windows.Forms.Panel,System.Windows.Forms.UserControl)">
+            <summary>
+            PANEL 에 CONTROL 입력
+            </summary>
+            <param name="form">메인 FORM</param>
+            <param name="main">입력 PANEL</param>
+            <param name="sub">입력 CONTROL</param>
+        </member>
+        <member name="M:WinFormHelper.Control.PanelHelper.NonScroll(System.Windows.Forms.Form,System.Windows.Forms.Panel,System.Windows.Forms.UserControl)">
+            <summary>
+            PANEL 에 CONTROL 입력(Non Scroll)
+            </summary>
+            <param name="form"></param>
+            <param name="main"></param>
+            <param name="sub"></param>
+        </member>
+        <member name="M:WinFormHelper.Control.PanelHelper.AutoScroll(System.Windows.Forms.Panel)">
+            <summary>
+            PANEL 자동 스크롤 적용
+            </summary>
+            <param name="main"></param>
+        </member>
+        <member name="T:WinFormHelper.Control.PanelSubHelper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.PanelSubHelper.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.PanelSubHelper.AddVerticalPanel(System.Windows.Forms.Form,System.Windows.Forms.Panel,System.Windows.Forms.UserControl,System.Int32)">
+            <summary>
+            세로 형태로 Panel 추가
+            </summary>
+            <param name="form">메인 FORM</param>
+            <param name="main">입력 PANEL</param>
+            <param name="sub">입력 CONTROL</param>
+            <param name="height_gap"></param>
+        </member>
+        <member name="M:WinFormHelper.Control.PanelSubHelper.AddFlowLayoutPanel(System.Windows.Forms.Form,System.Windows.Forms.FlowLayoutPanel,System.Windows.Forms.UserControl)">
+            <summary>
+            세로 형태로 Panel 추가
+            </summary>
+            <param name="form"></param>
+            <param name="main"></param>
+            <param name="sub"></param>
+            <param name="height_gap"></param>
+        </member>
+        <member name="M:WinFormHelper.Control.PanelSubHelper.DelVerticalPanel(System.Windows.Forms.Panel,System.Windows.Forms.UserControl)">
+            <summary>
+            SubPanel 삭제
+            </summary>
+            <param name="main">입력 PANEL</param>
+            <param name="sub">입력 CONTROL</param>
+        </member>
+        <member name="M:WinFormHelper.Control.PanelSubHelper.DelFlowLayoutPanel(System.Windows.Forms.FlowLayoutPanel,System.Windows.Forms.UserControl)">
+            <summary>
+            SubPanel 삭제
+            </summary>
+            <param name="main">입력 PANEL</param>
+            <param name="sub">입력 CONTROL</param>
+        </member>
+        <member name="M:WinFormHelper.Control.PanelSubHelper.AutoScroll(System.Windows.Forms.Panel)">
+            <summary>
+            
+            </summary>
+            <param name="main"></param>
+        </member>
+        <member name="M:WinFormHelper.Control.PanelSubHelper.AutoScroll(System.Windows.Forms.FlowLayoutPanel)">
+            <summary>
+            
+            </summary>
+            <param name="main"></param>
+        </member>
+        <member name="M:WinFormHelper.Control.PictureBoxHelper.Find(System.String,System.String)">
+            <summary>
+            이미지파일 확인
+            </summary>
+            <param name="path">파일경로</param>
+            <param name="name">파일명</param>
+            <returns></returns>
+        </member>
+        <member name="M:WinFormHelper.Control.PictureBoxHelper.Copy(System.String,System.String,System.String)">
+            <summary>
+            이미지파일 복사
+            </summary>
+            <param name="sav_path">저장경로</param>
+            <param name="org_path">원본경로</param>
+            <param name="name">파일명</param>
+        </member>
+        <member name="M:WinFormHelper.Control.PictureBoxHelper.Delete(System.String,System.String)">
+            <summary>
+            이미지파일 삭제
+            </summary>
+            <param name="path">파일경로</param>
+            <param name="name">파일명</param>
+        </member>
+        <member name="M:WinFormHelper.Control.PictureBoxHelper.View(System.Windows.Forms.PictureBox,System.String)">
+            <summary>
+            PictureBox 에서 이미지 출력
+            </summary>
+            <param name="box">PictureBox Name</param>
+            <param name="path">파일경로</param>
+        </member>
+        <member name="M:WinFormHelper.Control.PictureBoxHelper.Close(System.Windows.Forms.PictureBox)">
+            <summary>
+            PictureBox 에서 이미지 닫기
+            </summary>
+            <param name="box"></param>
+        </member>
+        <member name="T:WinFormHelper.Control.TableHelper">
+            <summary>
+            TableLayoutPanel 설정
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.TableHelper.Clear(System.Windows.Forms.Control)">
+            <summary>
+            TableLayoutPanel 내부 컨트롤 초기화
+            </summary>
+            <param name="control"></param>
+        </member>
+        <member name="M:WinFormHelper.Control.TableHelper.DeleteRow(System.Windows.Forms.TableLayoutPanel,System.Int32)">
+            <summary>
+            TableLayoutPanel Row 삭제
+            </summary>
+            <param name="panel">TableLayoutPanel</param>
+            <param name="del_row">삭제 ROW</param>
+        </member>
+        <member name="M:WinFormHelper.Control.ToolTipHelper.#ctor(System.Windows.Forms.Control,System.String,System.String)">
+            <summary>
+            TOOLTIP 생성
+            </summary>
+            <param name="box">Control Name</param>
+            <param name="title">TOOLTIP 제목</param>
+            <param name="str">TOOLTIP 내용</param>
+        </member>
+        <member name="T:WinFormHelper.Control.TrayIconHelper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.TrayIconHelper.#ctor(System.Windows.Forms.Form)">
+            <summary>
+            프로그램 트레이아이콘 자동 설정
+            </summary>
+            <param name="form"></param>
+        </member>
+        <member name="T:WinFormHelper.Control.TreeViewHelper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.TreeViewHelper.#ctor(System.Windows.Forms.TreeView)">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.TreeViewHelper.CheckTree">
+            <summary>
+            체크박스로 구성된 트리
+            </summary>
+            <param name="tree">TreeView</param>
+        </member>
+        <member name="M:WinFormHelper.Control.TreeViewHelper.CheckAll">
+            <summary>
+            모든 Node 체크
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.TreeViewHelper.CountLowDepth">
+            <summary>
+            최하위 Depth Count
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:WinFormHelper.Control.TextBoxHelper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.TextBoxHelper.#ctor">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.TextBoxHelper.LimitStringEvent(System.Windows.Forms.TextBox)">
+            <summary>
+            
+            </summary>
+            <param name="box"></param>
+        </member>
+        <member name="M:WinFormHelper.Control.TextBoxHelper.LimitValueEvent(System.Windows.Forms.TextBox,System.Int32,System.Int32)">
+            <summary>
+            TextBox 범위 (Integer)
+            </summary>
+            <param name="box">TextBox</param>
+            <param name="min">최소값</param>
+            <param name="max">최대값</param>
+        </member>
+        <member name="M:WinFormHelper.Control.TextBoxHelper.LimitValueEvent(System.Windows.Forms.TextBox,System.Double,System.Double,System.Int32)">
+            <summary>
+            TextBox 범위 (Double)
+            </summary>
+            <param name="box">TextBox</param>
+            <param name="min">최소값</param>
+            <param name="max">최대값</param>
+            <param name="point">자리수</param>
+        </member>
+        <member name="M:WinFormHelper.Control.TextBoxHelper.Hint(System.Windows.Forms.TextBox,System.String)">
+            <summary>
+            TEXTBOX 힌트
+            </summary>
+            <param name="box">TextBox</param>
+            <param name="str">HINT 문구</param>
+        </member>
+        <member name="M:WinFormHelper.Control.TextBoxHelper.Hint_Replace(System.Windows.Forms.TextBox,System.String)">
+            <summary>
+            TEXTBOX 힌트 문구변경
+            </summary>
+            <param name="box">TextBox</param>
+            <param name="str">HINT 변경문구</param>
+        </member>
+        <member name="T:WinFormHelper.Control.RichTextBoxHelper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Control.RichTextBoxHelper.InputSubscribe(System.Windows.Forms.RichTextBox,System.String,System.String)">
+            <summary>
+            RichTextBox 아래첨자
+            </summary>
+            <param name="box">RichTextBox</param>
+            <param name="FactorName">Main 변수 이름</param>
+            <param name="SubName">Sub 변수 이름</param>
+        </member>
+        <member name="T:WinFormHelper.Event.FormMoveHelper">
+            <summary>
+            Form Click Drag 이벤트
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Event.FormMoveHelper.#ctor(System.Windows.Forms.Form,System.Windows.Forms.PictureBox)">
+            <summary>
+            FORM MOVE EVENT
+            </summary>
+            <param name="form">EVENT FORM 설정</param>
+            <param name="image">EVENT PART 설정</param>
+        </member>
+        <member name="T:WinFormHelper.Event.KeyPressManager">
+            <summary>
+            키 입력 이벤트
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Event.KeyPressManager.KeyPress_Integer(System.Object,System.Windows.Forms.KeyPressEventArgs)">
+            <summary>
+            숫자(INTEGER) 입력 EVENT
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Event.KeyPressManager.KeyPress_Double(System.Object,System.Windows.Forms.KeyPressEventArgs)">
+            <summary>
+            숫자(DOUBLE) 입력 EVENT
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Event.KeyPressManager.TextBox_KeyPress_Double(System.Object,System.Windows.Forms.KeyPressEventArgs)">
+            <summary>
+            텍스트박스 숫자(DOUBLE) 입력 EVENT
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Event.KeyPressManager.KeyPress_String(System.Object,System.Windows.Forms.KeyPressEventArgs)">
+            <summary>
+            문자열 입력 EVENT
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Event.KeyPressManager.KeyPress_All(System.Object,System.Windows.Forms.KeyPressEventArgs)">
+            <summary>
+            모든 문자열 입력 EVENT
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Event.KeyPressManager.TextBox_KeyEvent_Ratio(System.Object,System.Windows.Forms.KeyEventArgs)">
+            <summary>
+            텍스트박스 비율(%) 입력 EVENT
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Event.KeyPressManager.TextBox_KeyLeave_Double(System.Object,System.EventArgs)">
+            <summary>
+            텍스트박스 Leave 발생 Event
+            </summary>
+        </member>
+        <member name="T:WinFormHelper.Event.PictureBoxButtonHelper">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Event.PictureBoxButtonHelper.#ctor(System.Windows.Forms.PictureBox)">
+            <summary>
+            PictureBox를 버튼처럼 설정
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Event.PictureBoxButtonHelper.Init(System.Drawing.Image,System.Windows.Forms.PictureBox)">
+            <summary>
+            버튼이미지 초기화
+            </summary>
+            <param name="img">PictureBox Image</param>
+            <param name="box">PictureBox Control</param>
+        </member>
+        <member name="M:WinFormHelper.Event.PictureBoxButtonHelper.MouseOut(System.Drawing.Image,System.Windows.Forms.PictureBox)">
+            <summary>
+            마우스가 이미지 밖으로 벗어났을 때
+            </summary>
+            <param name="img">PictureBox Image</param>
+            <param name="box">PictureBox Control</param>
+        </member>
+        <member name="M:WinFormHelper.Event.PictureBoxButtonHelper.MouseIn(System.Drawing.Image,System.Windows.Forms.PictureBox)">
+            <summary>
+            마우스가 이미지 안으로 들어왔을 때
+            </summary>
+            <param name="img">PictureBox Image</param>
+            <param name="box">PictureBox Control</param>
+        </member>
+        <member name="M:WinFormHelper.Event.PictureBoxButtonHelper.MouseClick(System.Drawing.Image,System.Windows.Forms.PictureBox)">
+            <summary>
+            마우스가 이미지 안에서 클릭했을 때
+            </summary>
+            <param name="img">PictureBox Image</param>
+            <param name="box">PictureBox Control</param>
+        </member>
+        <member name="T:WinFormHelper.Function.TimeManager">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Function.TimeManager.Stopwatch_Start">
+            <summary>
+            시간측정 시작시점
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Function.TimeManager.Stopwatch_Stop">
+            <summary>
+            시간측정 종료시점
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.Function.TimeManager.Stopwatch_Result">
+            <summary>
+            시간측정 결과
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:WinFormHelper.Function.TimeManager.Delay(System.Int32)">
+            <summary>
+            대기시간 설정
+            </summary>
+            <param name="MS">시간입력(밀리초)</param>
+            <returns></returns>
+        </member>
+        <member name="M:WinFormHelper.LoadingForm.OpenForm">
+            <summary>
+            LOADING OPEN
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.LoadingForm.CloseForm">
+            <summary>
+            LOADING CLOSE
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.LoadingForm.EditText(System.String,System.String)">
+            <summary>
+            LOADING TEXT 변경
+            </summary>
+            <param name="label_main">LOADING 제목</param>
+            <param name="label_sub">LOADING 내용</param>
+        </member>
+        <member name="F:WinFormHelper.LoadingForm.components">
+            <summary>
+            Required designer variable.
+            </summary>
+        </member>
+        <member name="M:WinFormHelper.LoadingForm.Dispose(System.Boolean)">
+            <summary>
+            Clean up any resources being used.
+            </summary>
+            <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        </member>
+        <member name="M:WinFormHelper.LoadingForm.InitializeComponent">
+            <summary>
+            Required method for Designer support - do not modify
+            the contents of this method with the code editor.
+            </summary>
+        </member>
+    </members>
+</doc>

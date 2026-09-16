@@ -1,0 +1,250 @@
+﻿<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>KSPOTHelper</name>
+    </assembly>
+    <members>
+        <member name="T:KSPOTHelper.License.EncryptHelper">
+            <summary>
+            C# AES 256 암복호화 알고리즘
+            출처: https://aspdotnet.tistory.com/2836
+            </summary>
+        </member>
+        <member name="M:KSPOTHelper.License.EncryptHelper.EncryptAES(System.String)">
+            <summary>
+            문자열 암호화
+            </summary>
+            <param name="plainText"></param>
+            <returns></returns>
+        </member>
+        <member name="M:KSPOTHelper.License.EncryptHelper.DecryptAES(System.String)">
+            <summary>
+            문자열 복호화
+            </summary>
+            <param name="encryptedText"></param>
+            <returns></returns>
+        </member>
+        <member name="T:KSPOTHelper.License.LicenseFileHelper">
+            <summary>
+            라이선스 파일 복호화
+            </summary>
+        </member>
+        <member name="M:KSPOTHelper.License.LicenseFileHelper.LoadLicenseExecute(System.String)">
+            <summary>
+            암호화 된 라이선스 파일 복호화
+            </summary>
+            <param name="licensePath">라이선스 파일 경로</param>
+            <returns></returns>
+        </member>
+        <member name="M:KSPOTHelper.License.LicenseFileHelper.LoadLicenseFile(System.String)">
+            <summary>
+            파일 데이터 그대로 반환
+            </summary>
+            <param name="licensePath">라이선스 파일 경로</param>
+            <returns></returns>
+        </member>
+        <member name="M:KSPOTHelper.License.LicenseFileHelper.CreateLicenseFile(System.String,KSPOTHelper.License.LicenseFileStruct,System.String)">
+            <summary>
+            라이선스 데이터를 암호화하여 파일 생성
+            </summary>
+            <param name="licensePath">라이선스 파일 경로</param>
+            <param name="newLicenseInfo">라이선스 정보</param>
+            <param name="fileStatus">라이선스 파일 상태</param>
+            <returns></returns>
+        </member>
+        <member name="T:KSPOTHelper.License.NetworkHelper">
+            <summary>
+            네트워크 Helper
+            </summary>
+        </member>
+        <member name="M:KSPOTHelper.License.NetworkHelper.isNetworkConnection">
+            <summary>
+            네트워크 연결 확인
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:KSPOTHelper.License.NetworkHelper.isNetworkAvailable">
+            <summary>
+            네트워크 사용가능 여부
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:KSPOTHelper.License.LicenseFileStruct">
+            <summary>
+            LICENSE 파일 구조
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.LicenseFileStruct.lic_key">
+            <summary>
+            라이선스 키
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.LicenseFileStruct.lic_type_cm">
+            <summary>
+            라이선스 타입
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.LicenseFileStruct.pc_key">
+            <summary>
+            PC 고유번호
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.LicenseFileStruct.active_dt">
+            <summary>
+            라이선스 기간 시작일
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.LicenseFileStruct.expire_dt">
+            <summary>
+            라이선스 기간 종료일
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.LicenseFileStruct.last_updt_dt">
+            <summary>
+            최근 접속일
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.LicenseFileStruct.lic_status">
+            <summary>
+            라이선스 상태
+            </summary>
+        </member>
+        <member name="T:KSPOTHelper.License.LicenseStatus">
+            <summary>
+            
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.LicenseStatus.Unknown">
+            <summary>
+            알 수 없음
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.LicenseStatus.Valid">
+            <summary>
+            유효
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.LicenseStatus.Disabled">
+            <summary>
+            비활성화
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.LicenseStatus.Expired">
+            <summary>
+            만료
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.LicenseStatus.Blocked">
+            <summary>
+            차단
+            </summary>
+        </member>
+        <member name="T:KSPOTHelper.License.Variable">
+            <summary>
+            LICENSE 관련 변수
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.Variable.WEBAPI_BASE_URL">
+            <summary>
+            WEB API 기본 경로
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.Variable.WEBAPI_LICENSE_URL">
+            <summary>
+            WEB API 라이선스 경로
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.Variable.WEBAPI_ID">
+            <summary>
+            WEB API 계정정보
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.Variable.WEBAPI_PW">
+            <summary>
+            WEB API 계정정보
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.Variable.NCSI_TEST_URL">
+            <summary>
+            네트워크 연결확인 URL
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.Variable.NCSI_TEST_RESULT">
+            <summary>
+            네트워크 연결확인
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.Variable.NCSI_DNS">
+            <summary>
+            네트워크 연결확인
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.Variable.NCSI_DNS_IP_ADDRESS">
+            <summary>
+            네트워크 연결확인
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.Variable.AES_KEY">
+            <summary>
+            AES 알고리즘 KEY
+            </summary>
+        </member>
+        <member name="F:KSPOTHelper.License.Variable.AES_IV">
+            <summary>
+            AES 알고리즘 KEY
+            </summary>
+        </member>
+        <member name="T:KSPOTHelper.License.Utils">
+            <summary>
+            Enum Description
+            </summary>
+        </member>
+        <member name="M:KSPOTHelper.License.Utils.ToDescription(System.Enum)">
+            <summary>
+            확장메서드(Description)
+            </summary>
+            <param name="source"></param>
+            <returns></returns>
+        </member>
+        <member name="M:KSPOTHelper.License.Utils.ToInteger(System.Enum)">
+            <summary>
+            확장메서드(Integer)
+            </summary>
+            <param name="source"></param>
+            <returns></returns>
+        </member>
+        <member name="T:KSPOTHelper.License.MachineCodeHelper">
+            <summary>
+            PC 고유번호 Helper
+            </summary>
+        </member>
+        <member name="M:KSPOTHelper.License.MachineCodeHelper.GetMachineCodePI(System.Int32)">
+            <summary>
+            Computes a machine code for Windows using SHA-256.
+            </summary>
+            <param name="v">Version of the method. If set to 2, computes machine code using UUID.</param>
+            <returns>A string representation of the machine code.</returns>
+        </member>
+        <member name="M:KSPOTHelper.License.MachineCodeHelper.GetSystemUUID">
+            <summary>
+            Gets the system UUID using WMIC command.
+            </summary>
+            <returns>A string representing the system UUID.</returns>
+        </member>
+        <member name="M:KSPOTHelper.License.MachineCodeHelper.ExecCommand(System.String,System.String)">
+            <summary>
+            Executes a command and returns the output.
+            </summary>
+            <param name="fileName">The name of the executable to run.</param>
+            <param name="args">The arguments to pass to the executable.</param>
+            <returns>The output of the command.</returns>
+        </member>
+        <member name="M:KSPOTHelper.License.MachineCodeHelper.ComputeSHA256Hash(System.String)">
+            <summary>
+            Computes the SHA-256 hash of the input string.
+            </summary>
+            <param name="input">The input string to hash.</param>
+            <returns>A string representation of the SHA-256 hash.</returns>
+        </member>
+    </members>
+</doc>
